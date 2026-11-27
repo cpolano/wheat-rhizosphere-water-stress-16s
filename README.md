@@ -37,8 +37,6 @@ Sample `Af07` = soil A, *Fusarium* pot, watering series 7 (column `A07` in `wate
 3. SILVA→NCBI taxonomy conversion (`code/taxonomy_conversion/`, counts unchanged) → `asv_table_taxonomy_ncbi.tsv`.
 4. Rhea: `Normalization.R` (scaling to the smallest library, 6,177 reads; no rarefaction), `Alpha-Diversity.R`, `Beta-Diversity.R` (generalized UniFrac, α = 0.5), `Taxonomic-Binning.R`.
 
-The scripts contain absolute paths from the original machine (`setwd(...)`, `/mnt/d/...`); edit them before re-running.
-
 ## Not included
 Raw reads (SRA) and nanopore metagenomes (SRA). The class- and order-level input tables of the R scripts (`order_*_table.csv`, `class_*_table.csv`) are to be added.
 
@@ -46,8 +44,4 @@ Raw reads (SRA) and nanopore metagenomes (SRA). The class- and order-level input
 See `CITATION.cff`. The taxonomy lookup adapts code by Zhao (2025; see `code/taxonomy_conversion/README.md`). Please also cite Rhea (Lagkouvardos et al., 2017, PeerJ 5:e2836, https://doi.org/10.7717/peerj.2836) and QIIME 2.
 
 ## Licence
-Code: MIT. Data and metadata: CC BY 4.0. (Confirm with co-authors before publishing.)
-
-## Notes on corrections
-- Watering series 18: the recorded schedule had runs of three and four consecutive skipped waterings, but the waterings on days 9, 19 and 61 were given during the trial. `data/metadata/watering_schedule.tsv` contains the corrected schedule; the reanalysis files in `data/reanalysis/` were recomputed with it, except the neural-network cross-validation (`nn_cv/`), which used the uncorrected series 18 (two values of one of 30 series per soil).
-- `data/figures_krona/`: Krona charts of the taxonomic origin of antiSMASH clusters (soils A, B, C), without the earlier correlation colouring.
+Code: MIT. Data and metadata: CC BY 4.0.
