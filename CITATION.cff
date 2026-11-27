@@ -16,5 +16,6 @@ authors:
     given-names: Giuseppe
   - family-names: Lettieri
     given-names: Teresa
+doi: 10.5281/zenodo.24597970
 license: MIT
-repository-code: "https://github.com/<user>/wheat-rhizosphere-water-stress-16s"
+repository-code: "https://github.com/cpolano/wheat-rhizosphere-water-stress-16s"
