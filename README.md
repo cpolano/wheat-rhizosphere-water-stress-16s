@@ -37,11 +37,18 @@ Sample `Af07` = soil A, *Fusarium* pot, watering series 7 (column `A07` in `wate
 3. SILVA→NCBI taxonomy conversion (`code/taxonomy_conversion/`, counts unchanged) → `asv_table_taxonomy_ncbi.tsv`.
 4. Rhea: `Normalization.R` (scaling to the smallest library, 6,177 reads; no rarefaction), `Alpha-Diversity.R`, `Beta-Diversity.R` (generalized UniFrac, α = 0.5), `Taxonomic-Binning.R`.
 
+The scripts contain absolute paths from the original machine (`setwd(...)`, `/mnt/d/...`); edit them before re-running.
+
 ## Not included
-Raw reads (SRA) and nanopore metagenomes (SRA). The class- and order-level input tables of the R scripts (`order_*_table.csv`, `class_*_table.csv`) are to be added.
+Raw reads (SRA) and nanopore metagenomes (SRA).
 
 ## How to cite
 See `CITATION.cff`. The taxonomy lookup adapts code by Zhao (2025; see `code/taxonomy_conversion/README.md`). Please also cite Rhea (Lagkouvardos et al., 2017, PeerJ 5:e2836, https://doi.org/10.7717/peerj.2836) and QIIME 2.
 
 ## Licence
 Code: MIT. Data and metadata: CC BY 4.0.
+
+## Archive
+- GitHub: https://github.com/cpolano/wheat-rhizosphere-water-stress-16s
+- Zenodo: https://doi.org/10.5281/zenodo.24597970
+- 16S reads: NCBI SRA, BioProject PRJNA1568354. Nanopore reads and assembly of starting soil A0: ENA study PRJEB71855 (run ERR12507125, assembly ERZ23476923).
