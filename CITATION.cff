@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the associated article and this archive."
+title: "Wheat rhizosphere bacteria under alternating water stress: 16S data and code"
+authors:
+  - family-names: Polano
+    given-names: Cesare
+  - family-names: Sanseverino
+    given-names: Isabella
+  - family-names: Navarro Cuenca
+    given-names: Anna
+  - family-names: Di Francesco
+    given-names: Alessandra
+  - family-names: Sarrocco
+    given-names: Sabrina
+  - family-names: Firrao
+    given-names: Giuseppe
+  - family-names: Lettieri
+    given-names: Teresa
+license: MIT
+repository-code: "https://github.com/<user>/wheat-rhizosphere-water-stress-16s"
