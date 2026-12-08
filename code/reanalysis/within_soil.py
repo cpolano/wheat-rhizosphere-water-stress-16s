@@ -1,8 +1,9 @@
 import numpy as np, pandas as pd
 from scipy import stats
-D="/mnt/user-data/uploads/"; OUT="/mnt/user-data/outputs/"
-raw=pd.read_csv(D+"FHB_16s_merged_table_ncbi.tsv",sep="\t",low_memory=False)
-wat=pd.read_csv(D+"watering.tsv",sep="\t",index_col=0)
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]; D=str(ROOT/"data")+"/"; OUT=str(ROOT/"results")+"/"; Path(OUT).mkdir(exist_ok=True)
+raw=pd.read_csv(D+"16S/asv_table_taxonomy_ncbi.tsv",sep="\t",low_memory=False)
+wat=pd.read_csv(D+"metadata/watering_schedule.tsv",sep="\t",index_col=0)
 rows=[]; rng=np.random.default_rng(5)
 def bc(X):
     n=len(X); M=np.zeros((n,n))
