@@ -1,7 +1,8 @@
 import numpy as np, pandas as pd
 from scipy import stats
-D="/mnt/user-data/uploads/"; OUT="/mnt/user-data/outputs/"
-raw=pd.read_csv(D+"FHB_16s_merged_table_ncbi.tsv",sep="\t",low_memory=False)
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]; D=str(ROOT/"data")+"/"; OUT=str(ROOT/"results")+"/"; Path(OUT).mkdir(exist_ok=True)
+raw=pd.read_csv(D+"16S/asv_table_taxonomy_ncbi.tsv",sep="\t",low_memory=False)
 samp=[f"{k}f{i:02d}" for k in "ABC" for i in range(1,31)]
 soil=np.array([s[0] for s in samp])
 C=raw[samp].values.astype(float); P=C/C.sum(0)            # ASV proportions (Rhea normalisation = proportion x 6177)
