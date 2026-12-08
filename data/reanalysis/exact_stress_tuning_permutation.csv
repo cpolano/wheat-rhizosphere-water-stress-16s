@@ -1,7 +1,0 @@
-level,soil,n_taxa,naive_p05,naive_p01,expected_by_chance_naive_p05,perm_p05,perm_fdr05,fixed_fn_p05,fixed_fn_fdr05
-order,A,121,16,5,21.0,4,0,8,1
-order,B,116,28,11,20.3,9,0,17,2
-order,C,120,28,11,21.1,13,0,7,0
-class,A,68,11,5,11.3,4,0,4,1
-class,B,67,18,6,12.4,4,0,10,0
-class,C,68,13,8,12.3,7,0,4,0
