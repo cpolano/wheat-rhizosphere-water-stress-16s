@@ -1,0 +1,2 @@
+file	format	type	num_seqs	sum_len	min_len	avg_len	max_len	Q1	Q2	Q3	sum_gap	N50	N50_num	Q20(%)	Q30(%)	AvgQual	GC(%)	sum_n
+ERR12507125.fasta.gz	FASTA	DNA	24,564	629,449,539	43	25,624.9	392,765	8,147	18,677.5	34,816.5	0	39,924	4,564	0	0	0	68.55	0
